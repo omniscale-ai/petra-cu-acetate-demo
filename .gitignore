@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+
+# FEFF outputs — regenerable from feff.inp + FEFF8L; only feff.inp is committed
+refs/feff/*/xmu.dat
+refs/feff/*/chi.dat
+refs/feff/*/feff*.dat
+refs/feff/*/feff.pad
+refs/feff/*/atoms.json
+refs/feff/*/log*.dat
+refs/feff/*/files.dat
+refs/feff/*/list.dat
+refs/feff/*/paths.dat
+refs/feff/*/xsect.bin
+
+# Demo runtime artefacts
+results_full.csv
+results_missing_anhydrous.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
